@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="108" fill="#0D7A82"/>
+  <rect x="64" y="64" width="384" height="384" rx="72" fill="#0A636A" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="4"/>
+  <!-- Stylized Erlenmeyer flask + Neubauer grid motif -->
+  <path d="M214 128h84v20h-14v66l78 134a30 30 0 0 1-26 45H176a30 30 0 0 1-26-45l78-134v-66h-14v-20z" fill="none" stroke="#FFFFFF" stroke-width="20" stroke-linejoin="round"/>
+  <path d="M196 292h120l34 58a14 14 0 0 1-12 21H174a14 14 0 0 1-12-21l34-58z" fill="#DCE5EB" fill-opacity="0.92"/>
+  <line x1="216" y1="330" x2="296" y2="330" stroke="#0D7A82" stroke-width="8" stroke-linecap="round"/>
+  <line x1="256" y1="296" x2="256" y2="364" stroke="#0D7A82" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="234" cy="252" r="10" fill="#D44E66"/>
+  <circle cx="278" cy="264" r="7" fill="#DCE5EB"/>
+  <circle cx="264" cy="230" r="6" fill="#DCE5EB"/>
+</svg>

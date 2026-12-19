@@ -1,0 +1,6 @@
+{
+  "name": "MeioCalc — Labican IFRS",
+  "description": "Calculadora de bancada e biblioteca offline de POPs para cultura celular do Labican IFRS (Campus Porto Alegre).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

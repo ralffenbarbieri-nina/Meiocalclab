@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-lab-bg: #DCE5EB;
+  --color-lab-surface: #FFFFFF;
+  --color-lab-subtle: #F2F6F8;
+  --color-lab-border: #BECED6;
+  --color-lab-divider: #E3ECEF;
+  --color-lab-ink: #132A33;
+  --color-lab-muted: #4C636E;
+
+  --color-teal-primary: #0D7A82;
+  --color-teal-hover: #0A6269;
+  --color-teal-soft: #E6F3F4;
+
+  --color-milliq: #256FA1;
+  --color-milliq-soft: #EAF2F8;
+
+  --color-dmem: #D44E66;
+  --color-dmem-soft: #FDF0F2;
+  --color-dmem-border: #F0B8C2;
+}
+
+html,
+body {
+  font-family: var(--font-sans);
+  background-color: #DCE5EB;
+  color: #132A33;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+@keyframes splash-fade-out {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+.splash-exit {
+  animation: splash-fade-out 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .splash-exit {
+    animation-duration: 0.01ms;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+/* Crisp custom scrollbars for lab tables */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #BECED6;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9BB1BD;
+}
